@@ -89,7 +89,7 @@ nav.main a:hover::after{width:100%}
 .hero-overlay{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 var(--gutter);pointer-events:none}
 .hero-overlay::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
   background:radial-gradient(ellipse 64% 54% at 50% 50%,rgba(255,255,255,.82),rgba(255,255,255,.42) 55%,transparent 80%)}
-.hero-eyebrow{font-size:11px;letter-spacing:.5em;text-transform:uppercase;color:var(--lemon);margin-bottom:clamp(18px,3vh,34px);opacity:0}
+.hero-eyebrow{font-size:11px;letter-spacing:.5em;text-transform:uppercase;color:var(--ember);margin-bottom:clamp(18px,3vh,34px);opacity:0}
 .hero-eyebrow .dot{display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--ember);vertical-align:middle;margin:0 .9em}
 h1.hero-title{font-size:clamp(44px,8.4vw,132px);line-height:.94;font-weight:300;color:var(--cream);letter-spacing:-.02em;text-shadow:0 2px 30px rgba(255,255,255,.85),0 1px 3px rgba(255,255,255,.9)}
 h1.hero-title .l{display:block;overflow:hidden}
@@ -105,7 +105,7 @@ h1.hero-title em{font-style:italic;color:var(--lemon);font-weight:400}
 /* generic */
 section{position:relative}
 .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
-.eyebrow{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--lemon);display:flex;align-items:center;gap:14px}
+.eyebrow{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--ember);display:flex;align-items:center;gap:14px}
 .eyebrow::before{content:"";width:26px;height:1px;background:var(--sea);display:inline-block}
 .reveal{opacity:0;transform:translateY(38px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
 .reveal.in{opacity:1;transform:none}
@@ -189,7 +189,7 @@ section{position:relative}
 .mi .name{font-family:var(--serif);font-size:19px;color:var(--cream);font-weight:500;line-height:1.15;transition:color .35s}
 .mi:hover .name{color:var(--lemon)}
 .mi .price{font-family:var(--sans);font-weight:500;font-size:15px;color:var(--cream);letter-spacing:.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
-.mi .price small{color:var(--sea);font-weight:400;font-size:10px;margin-right:2px}
+.mi .price small{color:var(--cream-dim);font-weight:400;font-size:10px;margin-right:2px}
 .mi .sub{padding:0 18px 16px;font-size:12px;color:var(--cream-faint);letter-spacing:.02em;font-weight:300}
 .menu-foot{text-align:center;margin-top:clamp(48px,7vh,80px)}
 
@@ -210,7 +210,7 @@ section{position:relative}
 .loc-list{border-top:1px solid var(--line)}
 .loc{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:clamp(16px,3vw,40px);padding:clamp(22px,3vh,34px) 0;border-bottom:1px solid var(--line-soft);transition:background .5s var(--ease);position:relative}
 .loc:hover{background:linear-gradient(90deg,rgba(193,91,60,.06),transparent)}
-.loc .idx{font-family:var(--serif);font-style:italic;color:var(--sea);font-size:15px}
+.loc .idx{font-family:var(--serif);font-style:italic;color:var(--cream-dim);font-size:15px}
 .loc .city{font-family:var(--serif);font-size:clamp(24px,2.6vw,38px);font-weight:400;color:var(--cream)}
 .loc .addr{font-size:13px;color:var(--cream-faint);font-weight:300;margin-top:4px;letter-spacing:.01em}
 .loc .rating{font-family:var(--sans);font-size:14px;color:var(--cream-dim);letter-spacing:.05em;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -237,7 +237,7 @@ footer{background:var(--void);border-top:1px solid var(--line-soft);padding:clam
 .foot-brand .brand{margin-bottom:20px}
 .foot-logo{height:66px}
 .foot-brand p{color:var(--cream-faint);font-weight:300;font-size:14px;max-width:32ch}
-.foot-col h4{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--sea);margin-bottom:18px;font-family:var(--sans);font-weight:500}
+.foot-col h4{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--cream-dim);margin-bottom:18px;font-family:var(--sans);font-weight:500}
 .foot-col a{display:block;color:var(--cream-dim);font-weight:300;font-size:14px;padding:6px 0;transition:color .3s}
 .foot-col a:hover{color:var(--lemon)}
 .foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-top:30px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--cream-faint);letter-spacing:.04em;font-weight:300}
