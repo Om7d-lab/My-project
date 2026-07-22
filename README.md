@@ -1,80 +1,42 @@
-# Capri Pizza — Italian Soul, Reimagined for the Digital World
+# Capri Pizza — Website
 
-An award-worthy digital experience for **Capri Pizza**, an Italian restaurant
-brand in the UAE. Built as a cinematic, editorial hospitality site — luxury
-Italian hospitality × cinematic storytelling × interactive digital art.
+A single-file, static website for **Capri Pizza**, an Italian pizzeria in
+Ajman, UAE. Everything lives in one `index.html` — HTML, CSS and JavaScript
+inline — so there is nothing to install and nothing to build.
 
-## Highlights
+## What's inside
 
-- **Cinematic homepage** — brief premium loader, a full-viewport hero with a
-  slowly rotating pizza, a canvas flour/steam particle field, scroll-driven
-  parallax and staggered headline reveals.
-- **Real brand data** — dish names, prices (AED) and **food photography** are
-  sourced directly from the official Capri Pizza menu. Locations, phone numbers
-  and ratings match the real brand.
-- **19 page types** — Home, Menu, Dish Detail, Our Story, Locations, Location
-  Detail, Reservations, Events, Private Dining, Gift Cards, The Capri Circle,
-  Journal + articles, Careers, Contact, FAQ, and four legal pages.
-- **Luxury menu experience** — sticky category nav, live search, dietary
-  filters, animated grid transitions.
-- **Premium flows** — a 7-step reservation flow with a beautiful success state,
-  event/private-dining enquiry forms, and a live-preview gift-card builder.
-- **Micro-interactions** — magnetic buttons, a custom cursor, text reveals,
-  image masking, marquee, accordion, page-level motion — all respecting
-  `prefers-reduced-motion`.
+- A real, styled multi-section site (Home, Menu, Story, Visit) with a fixed
+  navbar, hero, menu grid, opening hours and contact details.
+- Google Fonts (Fraunces, Barlow Condensed, Inter, Sacramento) and photography
+  loaded from Unsplash — no local assets required.
+- `Restaurant` JSON-LD structured data, Open Graph tags and a live "open now"
+  status indicator based on opening hours.
 
-## Design system
+## View it
 
-- **Type** — `Fraunces` (editorial serif display) + `Manrope` (modern sans),
-  via `next/font` for zero-layout-shift, self-hosted delivery.
-- **Palette** — warm ivory, cream, deep charcoal, espresso, tomato red, olive
-  green, terracotta, gold. Restrained and premium.
-- Tokens live in `tailwind.config.ts` and `src/app/globals.css`.
-
-## Tech
-
-- **Next.js 14** (App Router) · **React 18** · **TypeScript**
-- **Tailwind CSS** · **Framer Motion** · **Lenis** (smooth scroll)
-- Fully static / SSG — 86 pre-rendered routes.
-
-## Performance & SEO
-
-- `next/image` with AVIF/WebP, lazy loading and responsive sizes.
-- Reduced-motion fallbacks; particle field and smooth-scroll disable gracefully.
-- Structured data: Restaurant, LocalBusiness (per location), Menu, MenuItem,
-  FAQ, Event and Article schemas.
-- `sitemap.xml`, `robots.txt`, web manifest, dynamic Open Graph image,
-  per-page metadata and canonical URLs.
-
-## Accessibility
-
-- Semantic landmarks, skip link, keyboard-navigable menus/accordions/modals,
-  visible focus states, labelled forms, alt text, strong contrast.
-
-## Getting started
+Just open the file in a browser:
 
 ```bash
-npm install
-npm run dev      # http://localhost:3000
-npm run build    # production build
-npm start        # serve the build
+open index.html        # macOS
+xdg-open index.html    # Linux
 ```
 
-## Project structure
+Or serve it locally:
 
-```
-src/
-  app/                 # App Router pages, sitemap, robots, manifest, OG image
-  components/          # Navbar, Hero, DishCard, Modal, forms, home & story sections…
-  data/                # menu.ts (from official menu), locations, journal, site, faq
-  lib/schema.ts        # JSON-LD structured data
+```bash
+python3 -m http.server 8000   # then visit http://localhost:8000
 ```
 
-## Notes on content
+## Deploy
 
-Dish names, prices and photography come from the official Capri Pizza online
-menu. Editorial copy (descriptions, journal, story) was written to be warm and
-authentic **without inventing historical claims**. The Instagram section uses
-Capri's own food photography as a stand-in and links to
-[@capripizza.ae](https://www.instagram.com/capripizza.ae/); a live feed can be
-wired in with the Instagram Basic Display / Graph API.
+It's plain static HTML, so it works on any static host (GitHub Pages, Netlify,
+Vercel, Cloudflare Pages, S3 …). No build step — point the host at this folder
+and it serves `index.html` directly. An internet connection is needed at view
+time for the Google Fonts and Unsplash images.
+
+## Details
+
+- **Address** — Al Hamidiya 2, Hamidiya, Ajman, UAE
+- **Phone / WhatsApp** — +971 50 226 6485
+- **Instagram** — [@capripizza.ae](https://instagram.com/capripizza.ae)
